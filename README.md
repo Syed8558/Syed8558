@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Syed Sadath G
 
-<!--
-**Syed8558/Syed8558** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Scientist & Machine Learning Engineer specializing in building real-world AI systems across:
 
-Here are some ideas to get you started:
+- MLOps (MLflow, experiment tracking)
+- NLP (RNN, BERT, sentiment analysis, ticket classification)
+- Computer Vision (YOLOv10, real-time detection)
+- APIs (FastAPI, Flask)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Featured Projects
+
+### 🚀 Telco Customer Churn – MLflow MLOps
+Production-style ML pipeline for churn prediction with experiment tracking, model versioning, and API deployment.
+
+### 🧠 IT Helpdesk Ticket Classifier (RNN)
+Deep learning NLP system that automatically classifies support tickets into hardware, software, network, and security issues.
+
+### 🦺 Construction Safety Monitoring (YOLOv10)
+Real-time PPE detection system using CNN to detect helmets and safety vests from live CCTV footage.
+
+### 💬 YouTube Sentiment Analyzer (BERT)
+Live sentiment analysis of YouTube comments using Transformer-based NLP models.
+
+## 💼 Skills
+Python | SQL | Machine Learning | Deep Learning | NLP | Computer Vision | MLflow | FastAPI | Git
+
+## 📫 Let's connect
+LinkedIn:https://www.linkedin.com/in/syed-sadath-g-4224b71ab
