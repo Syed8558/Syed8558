@@ -1,7 +1,7 @@
 # Hi 👋, I'm Syed Sadath G
 
 🚀 **Data Scientist & Machine Learning Engineer**  
-🔍 Specializing in **NLP, Deep Learning, Computer Vision & MLOps**  
+🔍 Specializing in **NLP, Deep Learning, Computer Vision ,GenAI ,AgenticAI & MLOps**  
 📍 India | 💼 Open to Work  
 
 I build **end-to-end, production-ready machine learning systems** that transform raw data into actionable insights.  
